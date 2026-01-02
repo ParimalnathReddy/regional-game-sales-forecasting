@@ -29,8 +29,8 @@ Validated results using Wilcoxon permutation testing
 Clear EU vs JP preference differences across genres and platforms
 Ridge Regression achieved best RMSE and R² among tested models
 Statistical validation confirmed predictions were significantly better than baseline
+            
             EU p-value: 0.003
-
             JP p-value: 0.013
 
 🛠️ Tech Stack
